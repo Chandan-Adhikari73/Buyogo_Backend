@@ -24,6 +24,7 @@
     - `machineId`
     - `durationMs`
     - `defectCount`
+<img width="1920" height="1080" alt="Screenshot (98)" src="https://github.com/user-attachments/assets/8e064f7f-ea56-43cb-b256-751c3a2f61ea" />
 
 ---
 
@@ -37,3 +38,4 @@ Measure-Command {
     -ContentType "application/json" `
     -InFile events-1000.json
 }
+
